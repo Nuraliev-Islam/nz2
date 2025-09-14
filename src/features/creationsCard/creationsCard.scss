@@ -25,6 +25,7 @@
         display: flex;
         justify-content: center;
         align-items: center;
+        font-size: 14px;
     }
 
     &__desc{
@@ -33,11 +34,11 @@
         gap: 10px;  
 
         &__title{
-            font-size: 16px;
+            font-size: 13px;
         }
 
         &__desc{
-            font-size: 14px;
+            font-size: 11px;
         }
     }
 }
@@ -45,12 +46,6 @@
 @media screen and (max-width:1200px){
     .creationsCard{
         width: 75%;
-
-        &__desc{
-            &__desc{
-                font-size: 14px;
-            }
-        }
     }
 }
 
@@ -60,20 +55,21 @@
         width: 65%;
 
         &:hover{
-            transform: scale(1);
+            transform: scale(1);    
         }
 
         &__link{
+            font-size: 10px;    
             padding: 10px 10px;
         }
 
         &__desc{
             &__title{
-                font-size: 12px;
+                font-size: 10px;
             }
 
             &__desc{
-                font-size: 13px;
+                font-size: 9px;
             }
         }
     }

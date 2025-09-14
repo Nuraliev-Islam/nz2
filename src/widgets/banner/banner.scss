@@ -12,17 +12,17 @@
         align-items: start;
 
         &__title {
-            font-size: 80px;
+            font-size: 50px;
         }
 
         &__text {
-            font-size: 23px;
+            font-size: 15px;
             width: 400px;
             padding: 10px 0;
         }
 
         &__btn {
-            font-size: 18px;
+            font-size: 11px;
         }
     }
 
@@ -37,16 +37,16 @@
     .banner {
         &__info {
             &__title {
-                font-size: 75px;
+                font-size: 45px;
             }
 
             &__text {
-                font-size: 20px;
+                font-size: 13px;
                 width: 350px;
             }
 
             &__btn {
-                font-size: 17px;
+                font-size: 10px;
             }
         }
     }
@@ -58,16 +58,16 @@
 
         &__info {
             &__title {
-                font-size: 60px;
+                font-size: 35px;
             }
 
             &__text {
-                font-size: 16px;
-                width: 320px;
+                font-size: 10px;
+                width: 340px;
             }
 
             &__btn {
-                font-size: 15px;
+                font-size: 10px;
             }
 
             &__subs{
@@ -90,20 +90,16 @@
             order: 10;
 
             &__title {
-                font-size: 50px;
+                font-size: 30px;
             }
 
             &__text {
-                font-size: 14px;
+                font-size: 13px;
                 width: 80%;
             }
 
             &__btn {
-                font-size: 18px;
-            }
-
-            &__subs{
-                font-size: 18px;
+                font-size: 11px;
             }
         }
 
@@ -118,20 +114,16 @@
     .banner {
         &__info {
             &__title {
-                font-size: 40px;
+                font-size: 25px;
             }
 
             &__text {
-                font-size: 14px;
+                font-size: 10px;
                 width: 80%;
             }
 
             &__btn {
-                font-size: 15px;
-            }
-
-            &__subs{
-                font-size: 14px;
+                font-size: 9px;
             }
         }
     }

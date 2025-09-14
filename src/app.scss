@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
-// @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
 *,
 ::before,
@@ -155,10 +155,7 @@ a{
 body{
   background-color: var(--color-dark);
   color: var(--color-light);
-  font-family: 'Space Grotesk', sans-serif;
-  // font-family: 'Press Start 2P';
-  // background: linear-gradient(to bottom, #8B0000, #000000);
-  // background-attachment: fixed;
+  font-family: 'Press Start 2P';
 }
 
 html{
